@@ -1,1 +1,2 @@
-Welcome to the Tomb wiki!
+# Tomb
+Documenting is always a TODO
