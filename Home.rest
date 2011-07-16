@@ -8,4 +8,4 @@ This could become a *manual*, or even a **e-book**, who knows?
 `Tomb Homepage <http://tomb.dyne.org>`_
 
 Wiki todolist_.
-.._Tomb Wiki TodoList:
+.._todolist:Tomb Wiki TodoList
