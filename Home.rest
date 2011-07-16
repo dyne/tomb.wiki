@@ -6,3 +6,4 @@ This is just a wiki to collect some informations about Tomb.
 This could become a *manual*, or even a **e-book**, who knows?
 
 `Tomb Homepage <http://tomb.dyne.org>`_
+`Tomb Wiki TodoList`_.
