@@ -23,13 +23,13 @@ Archlinux
 ----------
 
 The AUR contains `tomb-git package <https://aur.archlinux.org/packages.php?ID=50459>`_. You can install it with `yaourt -S tomb-git`, and it will install the "main" development branch (user=dyne, branch=master).
-If you want to use a specific branch, you can just edit the lines that say
+If you want to use a specific branch, you can just edit the PKGBUILD in the lines that say
 ```sh
 #You can customize _gituser and _gitbranch to test specific developer's repo
 _gituser="dyne"
 _gitbranch="master"
 ```
-changing `_gituser` and `_gitbranch` according to your needs.
+changing ``_gituser`` and ``_gitbranch`` according to your needs.
 
 Now, you can test tomb!
 
