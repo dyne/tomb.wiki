@@ -1,3 +1,4 @@
+
 ####################
 How to test
 ####################
@@ -10,7 +11,7 @@ How can you do it? It depends on 1) what you want to test 2) what _distro_ you u
 Last stable
 ============
 
-Install tomb on your system (we provide a repository for debian, and a pkgbuild on aur for archlinux).
+Install tomb on your system (we provide a `repository for debian <http://apt.dyne.org>`, and a `pkgbuild on aur <https://aur.archlinux.org/packages.php?ID=48257>` for archlinux).
 
 Then, do all kind of things you want, and see if you can find any bugs
 
@@ -42,3 +43,16 @@ Others
 ----------
 
 I don't exactly know :(
+Probably the best thing is to uninstall tomb from your system (eg. `` sudo apt-get remote tomb`` )
+Then install it manually doing:
+```sh
+git clone 'git://github.com/UserName/Tomb.git'    #of course, change UserName with the name of the dev you are pulling from
+cd Tomb
+git checkout BranchName   #change BranchName with the name of the branch you are pulling from (default is "master")
+./configure
+make
+make install
+```
+
+Now you have the bleeding edge version of Tomb installed on your system!
+The downside is that it's not easy to uninstall it :(
