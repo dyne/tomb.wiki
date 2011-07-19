@@ -10,7 +10,7 @@ How can you do it? It depends on 1) what you want to test 2) what _distro_ you u
 Last stable
 ============
 
-Install tomb on your system (we provide a `repository for debian <http://apt.dyne.org>`, and a `pkgbuild on aur <https://aur.archlinux.org/packages.php?ID=48257>` for archlinux).
+Install tomb on your system (we provide a `repository for debian <http://apt.dyne.org>`_, and a `pkgbuild on aur <https://aur.archlinux.org/packages.php?ID=48257>`_ for archlinux).
 
 Then, do all kind of things you want, and see if you can find any bugs
 
