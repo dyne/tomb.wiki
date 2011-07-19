@@ -1,6 +1,7 @@
 Here the documents that we want to write.
 
-1. A [[QuickStart]]: create (and learn how to use) a tomb in 5 minutes
-2. [[AdvancedFeatures]]: how to use steganography, splitting, hooks
+#. A [[QuickStart]]: create (and learn how to use) a tomb in 5 minutes
+#. [[AdvancedFeatures]]: how to use steganography, splitting, hooks
+#. [[Contributing]]: how to help: testing, making patches for distro, developing, submitting patch, contact us
 
 back to [[home]]
