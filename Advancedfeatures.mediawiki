@@ -28,7 +28,6 @@ This hook file is useful to mount specified directory from the tomb in the user'
 For example if you want to mount the directories ''mail'' and ''documents'' in the ''Mail'' and ''Documents'' directories in $HOME you just have to create a file named bind-hooks in the tomb root and put inside this two column list:
 
 <code>
-mail          Mail
-
+mail          Mail <br>
 documents     Documents
 </code>
