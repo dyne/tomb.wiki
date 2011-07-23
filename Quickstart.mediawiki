@@ -1,0 +1,16 @@
+= Create a tomb =
+
+To create a new tomb just launch this command:
+
+<code>
+tomb create -s <tomb size in Mb>  <tomb name>
+</code>
+
+= Open an existing tomb =
+
+To open an exiating tomb use this command:
+
+<code>
+tomb open /path-to-tomb/tomb-name
+</code>
+
