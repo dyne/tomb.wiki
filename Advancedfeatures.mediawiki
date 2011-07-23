@@ -1,0 +1,20 @@
+== Hide the key ==
+
+
+To hide the key inside an image file (jpeg):
+
+<code>
+tomb  bury /path-to-key/key-name /path-to-file/jpg-file
+</code>
+
+
+== Extracts an hidden key ==
+
+
+To extract a pre-hidden key:
+
+<code>
+tomb  exhume /path-to-key/key-name /path-to-file/jpg-file
+</code>
+
+
