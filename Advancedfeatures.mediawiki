@@ -22,12 +22,13 @@ tomb exhume /path-to-key/key-name /path-to-file/jpg-file
 
 Hooks are special files that can be placed inside the tomb and trigger actions when it is opened and  closed.
 
-=== Bind Hooks ==
+=== Bind Hooks ===
 
 This hook file is useful to mount specified directory from the tomb in the user's home.
 For example if you want to mount the directories ''mail'' and ''documents'' in the ''Mail'' and ''Documents'' directories in $HOME you just have to create a file named bind-hooks in the tomb root and put inside this two column list:
 
 <code>
 mail          Mail
+
 documents     Documents
 </code>
