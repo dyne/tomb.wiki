@@ -14,3 +14,22 @@ To open an exiating tomb use this command:
 tomb open /path-to-tomb/tomb-name
 </code>
 
+if the key is in a different place of the tomb:
+
+<code>
+tomb open /path-to-tomb/tomb-name -k /path-to-key/key-name
+</code>
+
+== Close one or more tombs ==
+
+To close an opened tomb:
+
+<code>
+tomb close <tomb-name>
+</code>
+
+To close all opened tombs:
+
+<code>
+tomb close all
+</code>
