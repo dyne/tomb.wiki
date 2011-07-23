@@ -1,4 +1,4 @@
-= Create a tomb =
+== Create a tomb ==
 
 To create a new tomb just launch this command:
 
@@ -6,7 +6,7 @@ To create a new tomb just launch this command:
 tomb create -s <tomb size in Mb>  <tomb name>
 </code>
 
-= Open an existing tomb =
+== Open an existing tomb ==
 
 To open an exiating tomb use this command:
 
