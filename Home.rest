@@ -7,6 +7,8 @@ This could become a *manual*, or even a **e-book**, who knows?
 
 [[TesterHowTo]]
 
+[[Quickstart]]
+
 [[Tomb Wiki TodoList]]
 
 `Howto Install <https://github.com/dyne/Tomb/blob/master/INSTALL>`_
