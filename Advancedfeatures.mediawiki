@@ -25,12 +25,18 @@ Hooks are special files that can be placed inside the tomb and trigger actions w
 === Bind Hooks ===
 
 This hook file is useful to mount specified directory from the tomb in the user's home.
-For example if you want to mount the directories ''mail'' and ''documents'' in the ''Mail'' and ''Documents'' directories in $HOME you just have to create a file named bind-hooks in the tomb root and put inside this two column list:
 
-{|
-|mail
-|Mail
-|-
-|documents
-|Documents
-|}
+Suppose that you want to store securely in a tomb some directory placed in your home but theese directories must to be exactly where they are and not inside the tomb. For example the directories Mail and Documents.
+
+Bind-hooks helps you to solve this problem.
+Just move theese directories in the root of a tomb and create a file named bind-hooks also in the tomb's root.
+Now put inside the file a two columns table like the one in the example:
+
+<code>
+mail     Mail
+</code>
+<code>
+documents     Documents
+</code>
+
+In the first column are indicated paths relative to the tomb and in the second column are indicated paths relative to $HOME contents.
