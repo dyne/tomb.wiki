@@ -54,6 +54,7 @@ Just create a file named post-hooks in the tomb's root with this content:
 <code>
 #!/bin/sh
 
+
 <your preferred text editor> todoist.txt
 </code>
 
