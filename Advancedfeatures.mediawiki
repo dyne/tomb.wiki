@@ -4,7 +4,7 @@
 To hide the key inside an image file (jpeg):
 
 <code>
-tomb  bury /path-to-key/key-name /path-to-file/jpg-file
+tomb  bury /path/to/key /path/to/file.jpg
 </code>
 
 
@@ -14,7 +14,7 @@ tomb  bury /path-to-key/key-name /path-to-file/jpg-file
 To extract a pre-hidden key:
 
 <code>
-tomb exhume /path-to-key/key-name /path-to-file/jpg-file
+tomb exhume /path/to/key /path/to/file.jpg
 </code>
 
 
@@ -29,7 +29,7 @@ This hook file is useful to mount specified directory from the tomb in the user'
 Suppose that you want to store securely in a tomb some directory placed in your home but theese directories must to be exactly where they are and not inside the tomb. For example the directories Mail and Documents.
 
 Bind-hooks helps you to solve this problem.
-Just move theese directories in the root of a tomb and create a file named bind-hooks also in the tomb's root.
+Just move theese directories in the tomb's root and create a file named bind-hooks in the same place.
 Now put inside the file a two columns table like the one in the example:
 
 <code>
@@ -42,3 +42,18 @@ documents     Documents
 In the first column are indicated paths relative to the tomb and in the second column are indicated paths relative to $HOME contents.
 
 In this way every time you open the tomb your directories will be mounted in the right places.
+
+
+=== Post Hooks ===
+
+This hook file can consist of a shell script or a binary executable executed after opening the tomb.
+
+Suppose that you need to open your todolist.txt saved in the tomb's root every time you access it.
+Just create a file named post-hooks in the tomb's root with this content:
+
+<code>
+#!/bin/sh
+<your preferred text editor> todoist.txt
+</code>
+
+That's it!
