@@ -40,3 +40,5 @@ documents     Documents
 </code>
 
 In the first column are indicated paths relative to the tomb and in the second column are indicated paths relative to $HOME contents.
+
+In this way every time you open the tomb your directories will be mounted in the right places.
