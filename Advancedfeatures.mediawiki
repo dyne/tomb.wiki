@@ -34,7 +34,7 @@ Now put inside the file a two columns table like the one in the example:
 
 <code>
 mail     Mail
-</code></br>
+</code><br>
 <code>
 documents     Documents
 </code>
