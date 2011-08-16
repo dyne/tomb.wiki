@@ -56,7 +56,7 @@ Just create a file named post-hooks in the tomb's root with this content:
 </code>
 
 <code>
-<your preferred text editor> todoist.txt
+<your preferred text editor> todolist.txt
 </code>
 
 That's it!
