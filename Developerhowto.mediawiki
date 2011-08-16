@@ -38,3 +38,8 @@ To simplify this task we strongly suggest you to define the following alias:
 <code>
 $ git config --global alias.up "pull --rebase"
 </code>
+
+
+'''See also:'''
+
+[[TesterHowTo]]
