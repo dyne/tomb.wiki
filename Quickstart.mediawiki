@@ -38,3 +38,11 @@ To close all opened tombs:
 <code>
 tomb close all
 </code>
+
+If a tomb is busy and you want to close them:
+
+<code>
+tomb slam
+</code>
+
+WARNING: this command will kill all the processes that keeps a tomb busy.
