@@ -1,3 +1,9 @@
+== Workflow ==
+
+Some guidelines:
+* different things in different branches
+* when you're done, do a pull request
+
 == How to use our GIT setup ==
 
 Create a github account, then fork https://github.com/dyne/Tomb. You can now start doing commits and pull requests.
