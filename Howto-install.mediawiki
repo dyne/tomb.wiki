@@ -1,8 +1,19 @@
 == Install from sources ==
 
+To install Tomb from sources just download the .tar.gz file from dyne.org
+<code>
+wget http://ftp.dyne.org/tomb/releases/tomb-<version-number>.tar.gz
+</code>
+
+extract the tarball
+<code>
+tar xzvf tomb-<version-number>.tar.gz
+</code>
+
+and enter in the sources directory
+<code>
+cd Tomb
+</code>
+
 
 == Install from packages ==
-
-== See also ==
-
-The `Install <https://github.com/dyne/Tomb/blob/master/INSTALL>` file in the source code
