@@ -1,7 +1,7 @@
 Using GIT
 =========
 
-Create a github account, then [[fork|http://help.github.com/fork-a-repo]] https://github.com/dyne/Tomb. You can now start doing commits and pull requests.
+Create a github account, then [[fork|http://help.github.com/fork-a-repo/]] https://github.com/dyne/Tomb. You can now start doing commits and pull requests.
 Don't know git? You can read [[ProGit book|http://progit.org/book/]]; there are many other books/tutorials on the web, choose what you like most
 
 Tweaking GIT
@@ -32,3 +32,4 @@ See also
 =========
 
 [[TesterHowTo]]
+[[Github help|http://help.github.com/]]
