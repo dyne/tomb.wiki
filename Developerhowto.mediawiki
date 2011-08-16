@@ -1,6 +1,7 @@
 == How to use our GIT setup ==
 
 Create a github account, then fork https://github.com/dyne/Tomb. You can now start doing commits and pull requests.
+Don't know git? You can read http://progit.org/book/ ; there are many other books/tutorials on the web, choose what you like most
 
 === Tweaking GIT ===
 
