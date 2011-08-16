@@ -13,6 +13,8 @@ This could become a *manual*, or even a **e-book**, who knows?
 
 [[TesterHowTo]]
 
+[[DeveloperHowTo]]
+
 [[Tomb Wiki TodoList]]
 
 See also:
