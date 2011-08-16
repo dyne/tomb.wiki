@@ -39,7 +39,7 @@ To close all opened tombs:
 tomb close all
 </code>
 
-If a tomb is busy and you want to close them:
+If a tomb is busy and you want to close it:
 
 <code>
 tomb slam
