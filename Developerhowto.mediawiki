@@ -6,34 +6,35 @@ In case you have a developer account then you already exchanged your ssh public 
 
 Next step is to check out the code over a secure connection, which in our case listens on port '''2222''', therefore add this entry into your '''.ssh/config''' (create the file if needed)
 
-{{{
+<code>
 Host code.dyne.org
         Compression yes
         Port    2222
         User    git
-}}}
+</code>
 
 Then proceed cloning the repository
 
-{{{
+<code>
 git clone git@code.dyne.org:projectname.git
-}}}
+</code>
 
 note that the above git url differs in syntax from the anonymous url, especially with the use of colon before projectname.git
 
 '''Remember that all your commits will be publicly exposed online''', forever archived and associated with the username you are using,
 therefore think twice and check your '''.gitconfig''' file:
-{{{
+
+<code>
 [user]
         name = Public name or nick
         email = never@published.by.us
-}}}
+</code>
+
 Where you can setup whatever name you want, we have no particular requirements, just make sure it is actually appearing what you want to appear.
 
 Official codebase lives at ''git.dyne.org'' so when you '''pull''' you have to use '''git pull --rebase'''.
 To simplify this task we strongly suggest you to define the following alias:
-{{{
 
+<code>
 $ git config --global alias.up "pull --rebase"
-
-}}}
+</code>
