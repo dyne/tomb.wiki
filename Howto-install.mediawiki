@@ -15,13 +15,15 @@ tar xzvf tomb-<version-number>.tar.gz
 and enter in the sources directory
 
 <code>
-cd Tomb
+cd Tomb-<version-number>/
 </code>
 
+now you can compile with the classical three step process
+
+<code>
+# ./configure; make; make install
+</code>
+
+Enjoy!
 
 == Install from packages ==
-
-
-== See also ==
-
-The [[INSTALL|https://github.com/dyne/Tomb/blob/master/INSTALL]] file in the source code
