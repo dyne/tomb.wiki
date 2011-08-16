@@ -2,3 +2,7 @@
 
 
 == Install from packages ==
+
+== See also ==
+
+The `Install <https://github.com/dyne/Tomb/blob/master/INSTALL>` file in the source code
