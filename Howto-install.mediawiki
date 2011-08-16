@@ -20,3 +20,8 @@ cd Tomb
 
 
 == Install from packages ==
+
+
+== See also ==
+
+The [[INSTALL|https://github.com/dyne/Tomb/blob/master/INSTALL]] file in the source code
