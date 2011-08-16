@@ -1,3 +1,10 @@
+== Workflow ==
+
+Some guidelines:
+* different things in different branches
+* when you're done, do `git rebase dyne/master my_feature_branch`; then, open a pull request
+* usually, your feature branch should start from dyne/master. There can be exceptions, though.
+
 == How to use our GIT setup ==
 
 ''You need to read these instructions only if you have a development account, anonymous read-only access is granted at the url git@github.com:dyne''
