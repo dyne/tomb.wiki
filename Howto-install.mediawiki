@@ -69,6 +69,36 @@ There is a PKGBUILD for archlinux in the AUR:
 
 https://aur.archlinux.org/packages.php?ID=48257
 
+to install from it just download the tarball with the PKGBUILD and other required files
+
+<code>
+https://aur.archlinux.org/packages/tomb/tomb.tar.gz
+</code>
+
+extract the files
+
+<code>
+tar zxvf tomb.tar.gz
+</code>
+
+enter the PKGBUILD directory
+
+<code>
+cd tomb
+</code>
+
+and create the package with the command
+
+<code>
+makepkg -s
+</code>
+
+now you can install the package
+
+<code>
+pacman -U tomb-<version number>-<architecture>.pkg.tar.xz 
+</code>
+
 If you use yaourt just do:
 
 <code>
