@@ -1,28 +1,15 @@
-== Workflow ==
-
-Some guidelines:
-* different things in different branches
-* when you're done, do a pull request
-
 == How to use our GIT setup ==
 
-Create a github account, then fork https://github.com/dyne/Tomb. You can now start doing commits and pull requests.
-Don't know git? You can read http://progit.org/book/ ; there are many other books/tutorials on the web, choose what you like most
+''You need to read these instructions only if you have a development account, anonymous read-only access is granted at the url git@github.com:dyne''
 
-=== Tweaking GIT ===
-
-'''Remember that all your commits will be publicly exposed online''', forever archived and associated with the username you are using,
-therefore think twice and check your '''.gitconfig''' file:
+To clone the repository
 
 <code>
-[user]
-        name = Public name or nick
-        email = never@published.by.us
+git clone git@github.com:dyne/Tomb.git
 </code>
 
-Where you can setup whatever name you want, we have no particular requirements, just make sure it is actually appearing what you want to appear.
-
-we strongly suggest you to define the following alias:
+Official codebase lives at ''git@github.com:dyne'' so when you '''pull''' you have to use '''git pull --rebase'''.
+To simplify this task we strongly suggest you to define the following alias:
 
 <code>
 $ git config --global alias.up "pull --rebase"
