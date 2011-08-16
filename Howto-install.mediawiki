@@ -1,5 +1,11 @@
 == Install from sources ==
 
+Remember that to build tomb you need the following software/dep:
+
+<code>
+build-essential autoconf libtool gtk2.0-dev libnotify-dev zsh pinentry-curses pinentry-gtk2
+</code>
+
 To install Tomb from sources just download the .tar.gz file from dyne.org
 
 <code>
@@ -55,4 +61,16 @@ And then install Tomb simply by running:
 
 <code>
     sudo apt-get install tomb
+</code>
+
+=== Archlinux ===
+
+There is a PKGBUILD for archlinux in the AUR:
+
+https://aur.archlinux.org/packages.php?ID=48257
+
+If you use yaourt just do:
+
+<code>
+yaourt -S tomb
 </code>
