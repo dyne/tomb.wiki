@@ -1,7 +1,12 @@
 ##What's new
 ### Features
+* Warn if tomb is almost full
+* Block if user has swap activated
+* Slam kills more "softly"
 ### Bugfixes
+* Mountpoint is deleted after mounting
 ### Internal improvement
+* New option parsing system
 
 ## Shortlog
 ```
