@@ -47,7 +47,7 @@ and move the tomb file inside a Dropbox shared directory:
 mv <tomb-name>.tomb /dropbox/shared/directory/
 </code>
 
-Now everything must be ready to secure store your data inside the cloud
+Now everything must be ready to securely store your data inside the cloud
 whitout sacrifice your privacy.
 
 When you need access the tomb just launch this command:
