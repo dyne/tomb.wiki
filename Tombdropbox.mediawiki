@@ -2,6 +2,7 @@
 Or: How to use Dropbox and Tomb to securely store data in the cloud
 
 The cloud is potentially a useful thing.
+
 If you want to use it to share work stuff (ovbiously not confidentials ones) is
 not a problem the fact that your data are stored in remote servers that you can't
 effectively trust.
@@ -17,7 +18,8 @@ social storage service and Tomb,a simple to use, FLOSS, open minded, tool to
 encrypt data for desktop usage, with LUKS support.	
 
 First of all we suppose you have a Dropbox account.
-If you do not have Tomb installed on your linux box see thees instructions:
+
+If you do not have Tomb installed on your linux box see theese instructions:
 https://github.com/dyne/Tomb/wiki/Howto-install
 
 Now you are ready to create your tomb to store safely your personal data in a
