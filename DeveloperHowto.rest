@@ -34,5 +34,5 @@ Some suggestions to work tidier:
 See also
 =========
 
-[[TesterHowTo]]
-[[Github help|http://help.github.com/]]
+* [[TesterHowTo]]
+* [[Github help|http://help.github.com/]]
