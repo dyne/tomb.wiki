@@ -19,5 +19,7 @@ This could become a *manual*, or even a **e-book**, who knows?
 
 [[Tomb Wiki TodoList]]
 
+Changelog for new release: [[Release1.1]]
+
 See also:
 `Tomb Homepage <http://tomb.dyne.org>`_
