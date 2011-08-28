@@ -3,7 +3,7 @@
 ### Features
 * Warn if tomb is almost full
 * Block if user has swap activated
-* Slam kills more "softly"
+* subcommand "slam" kills any process which is using the tomb, then close it
 
 ### Bugfixes
 * Mountpoint is deleted after mounting
