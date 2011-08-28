@@ -13,6 +13,8 @@
 * New option parsing system
 
 ## Shortlog
+(get it with `git log --oneline 16e7..HEAD`)
+
 ```
 938cb01 Use rmdir instead of rm -r (refs #7)
 1eb5157 Fix #7 tomb's mountpoint persistence
