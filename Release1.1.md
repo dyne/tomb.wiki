@@ -2,15 +2,21 @@
 
 ### Features
 * Warn if tomb is almost full
-* Block if user has swap activated
+* Block if user has swap activated (unless `--ignore-swap` is used)
 * subcommand "slam" kills any process which is using the tomb, then close it
+* color output :)
+* subcommand "list": show mounted tombs
+* better integration between cli and tray
+* -o flag: specify mount options
 
 ### Bugfixes
 * Mountpoint is deleted after mounting
 * Password with spaces were not hadnled properly; now they are
+* Packaging fixes: archlinux and debian packages should work better now!
 
 ### Internal improvement
 * New option parsing system
+* code cleaning
 
 ## Shortlog
 (get it with `git log --oneline 16e7..HEAD`)
