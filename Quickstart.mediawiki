@@ -20,7 +20,7 @@ tomb open /path-to-tomb/tomb-name
 if the key is in a different place of the tomb:
 
 <code>
-tomb open /path-to-tomb/tomb-name -k /path-to-key/key-name
+tomb open -k /path-to-key/key-name /path-to-tomb/tomb-name
 </code>
 
 
