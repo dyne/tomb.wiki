@@ -28,7 +28,7 @@ unsecure cloud service.
 Open a terminal and launch this command to create a tomb of X MB:
 
 <code>
-tomb -s X <tomb-name>
+tomb create -s X <tomb-name>
 </code>
 
 It is recommended to not create the tomb inside one of the Dropbox directories
@@ -53,7 +53,7 @@ whitout sacrifice your privacy.
 When you need access the tomb just launch this command:
 
 <code>
-tomb open /dropbox/shared/directory/<tomb-name>.tomb -k /secure/place/<tomb-name>.tomb.key
+tomb -k /secure/place/<tomb-name>.tomb.key /dropbox/shared/directory/<tomb-name>.tomb open
 </code>
 
 your tomb will be open and accessible inside the media directory like so:
