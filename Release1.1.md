@@ -11,7 +11,7 @@ Now, this bug has been fixed. This, however, won't fix the tomb that you created
 * color output :)
 * subcommand "list": show mounted tombs
 * better integration between cli and tray
-* -o flag: specify mount options
+* `-o` flag: specify mount options
 
 ### Bugfixes
 * Mountpoint is deleted after mounting
