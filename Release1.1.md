@@ -1,3 +1,7 @@
+First of all, an important notice: the previous version of Tomb had a bug. A VERY GRAVE BUG.
+Passwords containing odd characters where badly interpreted: this means that if you password was `I am 12!! perfectly 7^!@^#38123 secure`, it could have been understood by tomb as `I`. yes, it was "splitted" at the first character. And yes, you thought to have a really great passphrase. Instead, you were using `I`. Try it yourself, even with an old release of tomb. You might be able to open your tomb using just `I` as password.
+Now, this bug has been fixed. This, however, won't fix the tomb that you created and used. You need to create a new one, move the content, then securely delete the old tomb and the old key.
+
 ##What's new
 
 ### Features
