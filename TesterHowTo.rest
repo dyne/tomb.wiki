@@ -40,6 +40,7 @@ Then install it manually doing:
 git clone 'git://github.com/UserName/Tomb.git'    #of course, change UserName with the name of the dev you are pulling from
 cd Tomb
 git checkout BranchName   #change BranchName with the name of the branch you are pulling from (default is "master")
+autoreconf -i
 ./configure
 make
 make install
