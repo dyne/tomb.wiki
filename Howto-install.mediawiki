@@ -27,7 +27,7 @@ cd Tomb-<version-number>/
 now you can compile with the classical three step process
 
 <code>
-# ./configure; make; make install
+# autoreconf -i; ./configure; make; make install
 </code>
 
 Enjoy!
