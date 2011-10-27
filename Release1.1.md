@@ -16,6 +16,7 @@ Now, this bug has been fixed. This, however, won't fix the tomb that you created
 ### Bugfixes
 * Mountpoint is deleted after mounting
 * Password with spaces were not hadnled properly; now they are
+* exit code is now nonzero if errors occur. This will easy the integration into GUIs
 * Packaging fixes: archlinux and debian packages should work better now!
 
 ### Internal improvement
