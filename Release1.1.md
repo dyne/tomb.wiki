@@ -18,6 +18,7 @@ Now, this bug has been fixed. This, however, won't fix the tomb that you created
 * Password with spaces were not hadnled properly; now they are
 * exit code is now nonzero if errors occur. This will easy the integration into GUIs
 * Packaging fixes: archlinux and debian packages should work better now!
+* minor fixes
 
 ### Internal improvement
 * New option parsing system
