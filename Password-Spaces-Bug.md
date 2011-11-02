@@ -1,6 +1,17 @@
 Tomb 1.0 has a bug. A VERY GRAVE BUG. Passwords containing odd characters where badly interpreted: this means that if you password was I am 12!! perfectly 7^!@^#38123 secure, it could have been understood by tomb as I. yes, it was "splitted" at the first odd character. And yes, you thought to have a really great passphrase. Instead, you were using a single character one. Try it yourself, even with an old release of tomb. You might be able to open your tomb using just I as password.
 Now, this bug has been fixed. This, however, won't fix the tomb that you created and used. You need to create a new one, move the content, then securely delete the old tomb and the old key.
 
+## Is it my case?
+
+There are several ways to check:
+### askpass
+use `tomb askpass`. Enter your password, and check if it printed what you tiped, or a shorter one
+### try a shorter password
+Suppose your password is `a very good password`.
+Try using just `a` as password. If it correctly opens your password, you are affected by the bug.
+
+If unsure, just do it.
+
 ## That's my case! what should I do now?
 
 If you still use tomb 1.0, you have to do it the hard way. Otherwise, use `tomb passwd` (see below)
