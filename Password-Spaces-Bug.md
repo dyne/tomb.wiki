@@ -3,7 +3,7 @@ Now, this bug has been fixed. This, however, won't fix the tomb that you created
 
 ## That's my case! what should I do now?
 
-If you still use tomb 1.0, you have to do it the hard way. Otherwise, use `tomb passwd`
+If you still use tomb 1.0, you have to do it the hard way. Otherwise, use `tomb passwd` (see below)
 
 ### The hard way
 Well, actually not that hard.
