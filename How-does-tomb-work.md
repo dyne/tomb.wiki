@@ -1,5 +1,5 @@
 ![Tomb model scheme](http://imageshack.us/photo/my-images/208/tombmodel.jpg/)
-## Parts
+
 ### The tomb
 
 The tomb is just a file containing luks with an ext3 filesystem inside.
