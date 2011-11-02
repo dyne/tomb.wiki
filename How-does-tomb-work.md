@@ -1,4 +1,6 @@
-![Tomb model scheme](http://imageshack.us/photo/my-images/208/tombmodel.jpg/)
+![Tomb model scheme](http://img208.imageshack.us/img208/448/tombmodel.th.jpg)
+
+Uploaded with <a target='_blank' href='http://imageshack.us'>ImageShack.us</a>
 
 ### The tomb
 
