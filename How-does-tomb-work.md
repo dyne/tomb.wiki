@@ -1,7 +1,5 @@
 ![Tomb model scheme](http://img208.imageshack.us/img208/448/tombmodel.th.jpg)
 
-Uploaded with <a target='_blank' href='http://imageshack.us'>ImageShack.us</a>
-
 ### The tomb
 
 The tomb is just a file containing luks with an ext3 filesystem inside.
