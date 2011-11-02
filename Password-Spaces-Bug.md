@@ -9,7 +9,7 @@ If you still use tomb 1.0, you have to do it the hard way. Otherwise, use passwd
 
 * create a new tomb, and use a password with no spaces
 * move the content from the old to the new one
-* WIPE the old tomb and, most importantly, the old key (actually, wiping the key shoudl be enough). Please note that you shouldn't just _delete_ the file; you have to securely delete it. There are lots of tools that can do it, altough their effectiveness is debated, especially on journaling filesystems, like ext3/ext4. You can check `wipe`, `srm`.
+* WIPE the old tomb and, most importantly, the old key (actually, wiping the key shoudl be enough). Please note that you shouldn't just _delete_ the file; you have to securely delete it. There are lots of tools that can do it, altough their effectiveness is debated, especially on journaling filesystems, like ext3/ext4. You can check `wipe`, `srm`. `shred`
 
 ### Passwd
 
