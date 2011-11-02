@@ -1,3 +1,4 @@
+![Tomb model scheme](http://imageshack.us/photo/my-images/208/tombmodel.jpg/)
 ## Parts
 ### The tomb
 
