@@ -32,3 +32,7 @@ The usage should be
 `tomb passwd $keyfile`
 
 And be similar to the traditional `passwd` unix command: ask the old password, then confirm the new one two times.
+
+## Notes
+
+If you really want to use spaces in your password, you have to keep in mind that tomb 1.0 WON'T open your tomb.
