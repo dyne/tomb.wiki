@@ -30,7 +30,7 @@ It's important to add the `-o allow_root` option because otherwise root will not
 
 Last but not least open your tomb:
 
-`tomb open /local/mountpoint/yourthings.tomb /path/to/key`
+`tomb open /local/mountpoint/yourthings.tomb -k /path/to/key`
 
 That's all folks!
 
