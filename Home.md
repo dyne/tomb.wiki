@@ -18,4 +18,4 @@ end users stop here, below are resources for developers, testers, packagers
  * [[Tomb Wiki TodoList]]
  * Changelog for new release: [[Release 1.2]]
 
-See also [Tomb Homepage](https://tomb.dyne.org)
+See also [Tomb Homepage](http://tomb.dyne.org)
