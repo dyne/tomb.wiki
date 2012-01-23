@@ -2,13 +2,15 @@
 ##Abstract
 
 If you want to use a remote server to store your personal data safely on a tomb, sshfs can help you.
-Indeed, an ssh server is one of the most common services present in a server and sshfs allows you to mount easily the remote filesystem on your pc via ssh.
+Indeed, an ssh server is one of the most common services in a server and sshfs allows you to mount the remote filesystem on your pc via ssh.
 
-In this way it's easy to sync between different PC the same tomb implementing a dropbox-like cloud.
+### Advantages
 
-Respect dropbox this method is more efficent in terms of bandwidth optimization.
+* Easy to set-up, for syncing tomb between computers
+* Much faster that [[TombDropbox]] : if you change one byte of an 1GB tomb, dropbox will re-send the new file, which is very slow. sshfs will just send the differences, so this is surprisingly fast
 
-One limit is that you can use your tomb allways with one read-write access per time. 
+### Limitations
+* NOT good for sharing in real-time: the same tomb cannot be opened by two different computers in read/write mode
 
 ##HOWTO
 
@@ -31,3 +33,7 @@ Last but not least open your tomb:
 `tomb open /local/mountpoint/yourthings.tomb /path/to/key`
 
 That's all folks!
+
+## See also
+ * [[TombDropbox]]
+ * [[Varioustombhowto]]
