@@ -6,9 +6,9 @@ Indeed, an ssh server is one of the most common services present in a server and
 
 In this way it's easy to sync between different PC the same tomb implementing a dropbox-like cloud.
 
-Respect dropbox and others services like it this method have some limitations.
-For example you can use your tomb allways with one read-write access per time and 
+Respect dropbox this method is more efficent in terms of bandwidth optimization.
 
+One limit is that you can use your tomb allways with one read-write access per time. 
 
 ##HOWTO
 
