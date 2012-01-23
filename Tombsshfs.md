@@ -1,4 +1,5 @@
-#Abstract
+#Tomb and sshfs
+##Abstract
 
 If you want to use a remote server to store your personal data safely on a tomb, sshfs can help you.
 Indeed, an ssh server is one of the most common services present in a server and sshfs allows you to mount easily the remote filesystem on your pc via ssh.
