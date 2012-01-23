@@ -1,14 +1,14 @@
-= Using tomb with cloud storage =
+# Using tomb with cloud storage
 Or: How to use Dropbox and Tomb to securely store data in the cloud
 
-== Summary ==
+## Summary
 it is a very easy and interesting method, but have some limitations. Some are tomb's fault, some are dropbox's fault
 
-=== Limitations ===
+### Limitations
 * you can NOT open a tomb from two different places at the same time (this will do bad things, as there is currently no lock)
 * syncing changes to dropbox is veery slow because dropbox sucks and doesn't handle deltas. If you are using similar programs, that handles deltas (sshfs, rsync, sparkleshare) this limitation is going to disappear.
 
-== Abstract ==
+## Abstract
 
 The cloud is potentially a useful thing.
 
@@ -26,7 +26,7 @@ Most specifically we'll talk about Dropbox, an increasingly diffused cloud
 social storage service and Tomb,a simple to use, FLOSS, open minded, tool to 
 encrypt data for desktop usage, with LUKS support.	
 
-== HOWTO ==
+## HOWTO
 
 First of all we suppose you have a Dropbox account.
 
