@@ -1,4 +1,5 @@
 ![Tomb model scheme](http://img208.imageshack.us/img208/448/tombmodel.th.jpg)
+[See at full size](http://imageshack.us/photo/my-images/545/tombmodel.jpg/)
 
 ### The tomb
 
