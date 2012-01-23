@@ -7,7 +7,7 @@ Indeed, an ssh server is one of the most common services in a server and sshfs a
 ### Advantages
 
 * Easy to set-up, for syncing tomb between computers
-* Much faster that [[TombDropbox]] : if you change one byte in a 1GB tomb, dropbox will re-send the new file, which is very slow. sshfs will just send the differences, so this is surprisingly fast
+* Much faster that [[TombDropbox]] : if you change one byte in a 1GB tomb, dropbox will re-send the _whole_ file, which is very slow. sshfs will just send the differences, so this is surprisingly fast
 
 ### Limitations
 * NOT good for sharing in real-time: the same tomb cannot be opened by two different computers in read/write mode
