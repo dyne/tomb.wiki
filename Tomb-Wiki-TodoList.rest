@@ -3,5 +3,5 @@ Here the documents that we want to write.
 - A [[QuickStart]]: create (and learn how to use) a tomb in 5 minutes
 - [[AdvancedFeatures]]: how to use steganography, splitting, hooks
 - [[Contributing]]: how to help: testing, making patches for distro, developing, submitting patch, contact us
-
+- [[TombSshfs]]: how to use a remote tomb with `sshfs`
 back to [[home]]
