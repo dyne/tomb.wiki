@@ -4,13 +4,16 @@
 If you want to use a remote server to store your personal data safely on a tomb, sshfs can help you.
 Indeed, an ssh server is one of the most common services present in a server and sshfs allows you to mount easily the remote filesystem on your pc via ssh.
 
+In this way it's easy to sync between different PC the same tomb implementing a dropbox-like cloud.
+Respect dropbox and others services like it this method have some limitation.
+For example you can use your tomb allways with one read-write access per time and 
+
+
 ##HOWTO
 
 Just copy your tomb on the remote server via scp:
 
-<code>
-scp /path/to/yourthings.tomb user@remote.host:/
-</code>
+`scp /path/to/yourthings.tomb user@remote.host:/`
 
 Install Sshfs on your system, for example if you use debian do:
 
