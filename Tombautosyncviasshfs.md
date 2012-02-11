@@ -19,7 +19,7 @@ zenity --notification --text='Tomba locale montata correttamente'
 if sshfs remote.server:/ /local/mountpoint/; then
     tomb open /local/mountpoint/remote.tomb -k /tmp/remote.tomb.key
     wipe -f -s /tmp/local.tomb.key
-    zenity --notification --text=zenity --notification --text=''Tomba remota montata correttamente'
+    zenity --notification --text=zenity --notification --text='Tomba remota montata correttamente'
 else
     wipe -f -s /tmp/local.tomb.key
     zenity --error --text='Non riesco a raggiungere il server remoto!' --title='Orrore!'
