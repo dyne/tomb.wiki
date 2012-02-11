@@ -27,7 +27,7 @@ else
 fi
 ###### POST-HOOK
 remotetomb="/media/remote.tomb/"
-localtomb="/media/local.tomb/
+localtomb="/media/local.tomb/"
 lockfile="/local/mountpoint/tomb.lock"
 (flock 5
 if  tomb list $remotetomb;then #se la tomba e' montata
