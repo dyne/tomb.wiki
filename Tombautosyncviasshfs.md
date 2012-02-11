@@ -16,11 +16,12 @@ unfortunately, we can't just use a "shared" tomb, because tomb cannot be mounted
 Furthermore, tomb has (still) no way to use a lock. So, we need to do it ourselves with an external lock (just aside to the tomb).
 
 What we do is (periodically):
- # acquiring the lock
- # mounting the remote tomb
- # using unison to do sync
- # unmounting
- # releasing the lock
+
+ 1. acquiring the lock
+ 2. mounting the remote tomb
+ 3. using unison to do sync
+ 4. unmounting
+ 5. releasing the lock
 
 ###The HORRIBLE code
 
