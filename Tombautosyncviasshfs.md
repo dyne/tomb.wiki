@@ -6,7 +6,7 @@
 
 **######################################################**
 
-`
+```sh
 ####### START SESSION SCRIPT
 export   imgpath=`zenity --file-selection --text='Seleziona il file da cui   estrarre la chiave' --title='Seleziona un file immagine'`
 tomb exhume $imgpath /tmp/local.tomb
@@ -41,4 +41,4 @@ else
     zenity --error --text='La tomba remota non è montata!' --title='Orrore!'
 fi
 ) 5> $lockfile
-`
+```
