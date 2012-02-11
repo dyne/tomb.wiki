@@ -6,6 +6,13 @@
 
 **######################################################**
 
+###Scenario
+
+We have two laptop: a big one and a netbook and we need to share a tomb with personal settings and data.
+
+
+
+
 ```sh
 ####### START SESSION SCRIPT
 export   imgpath=`zenity --file-selection --text='Seleziona il file da cui   estrarre la chiave' --title='Seleziona un file immagine'`
