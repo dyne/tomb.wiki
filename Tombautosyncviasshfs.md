@@ -10,6 +10,12 @@
 
 We have two laptop: a big one and a netbook and we need to share a tomb with personal settings and data.
 
+###Description
+
+unfortunately, we can't just use a "shared" tomb, because tomb cannot be mounted by more than one computer.
+Furthermore, tomb has (still) no way to use a lock. So, we need to do it ourselves with an external lock (just aside to the tomb).
+What we do it is (periodically) acquiring the lock, mounting the remote tomb, using unison to do sync, unmounting, releasing the lock.
+
 
 
 ###The HORRIBLE code
