@@ -29,9 +29,7 @@ What we do is (periodically):
 #!/bin/bash
 # LOGIN SCRIPT
 
-remotetomb="/media/remote.tomb/"
-localtomb="/media/local.tomb/"
-remotelock="/local/mountpoint/tomb.lock"
+lockfile="/local/mountpoint/tomb.lock"
 
 export   imgpath=`zenity --file-selection --text='Seleziona il file da cui   estrarre la chiave' --title='Seleziona un file immagine'`
 
