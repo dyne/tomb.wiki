@@ -57,6 +57,7 @@ fi
 
 
 ```sh
+#!/bin/bash
 # POST-HOOK IN REMOTE TOMB
 
 remotetomb="/media/remote.tomb/"
@@ -73,6 +74,7 @@ fi
 
 
 ```sh
+#!/bin/bash
 #LOGOUT SCRIPT 
 
 lockfile="/local/mountpoint/tomb.lock"
@@ -92,6 +94,7 @@ fi
 
 
 ```sh
+#!/bin/bash
 # CRON SCRIPT
 
 remotetomb="/media/remote.tomb/"
