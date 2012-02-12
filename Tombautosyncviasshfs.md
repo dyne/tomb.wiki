@@ -25,8 +25,8 @@ What we do is (periodically):
 
 ###The HORRIBLE code
 
-```sh
-#/bin/bash
+```bash
+#!/bin/bash
 # LOGIN SCRIPT
 
 remotetomb="/media/remote.tomb/"
