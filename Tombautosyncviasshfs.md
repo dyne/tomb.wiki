@@ -30,7 +30,7 @@ What we do is (periodically):
 # LOGIN SCRIPT
 
 remotetomb="/media/remote.tomb/"
-localtomb="/media/local.tomb/
+localtomb="/media/local.tomb/"
 remotelock="/local/mountpoint/tomb.lock"
 
 export   imgpath=`zenity --file-selection --text='Seleziona il file da cui   estrarre la chiave' --title='Seleziona un file immagine'`
@@ -60,7 +60,7 @@ fi
 # POST-HOOK IN REMOTE TOMB
 
 remotetomb="/media/remote.tomb/"
-localtomb="/media/local.tomb/
+localtomb="/media/local.tomb/"
 
 if unison $remotetomb $localtomb;then
 	zenity --notification --text='Dati sincronizzati con successo' --title='Ok!'
@@ -81,7 +81,7 @@ wipe -f -s /tmp/local.tomb.key
 
 (flock 5
 if tomb close all; then
-	zenity --notification --text=zenity --notification --text=''Tombe smontate correttamente'
+	zenity --notification --text=zenity --notification --text='Tombe smontate correttamente'
 else
 	zenity --error --text='Non sono riuscito a smontare le tombe!' --title='Orrore!'
 	return 1
@@ -95,7 +95,7 @@ fi
 # CRON SCRIPT
 
 remotetomb="/media/remote.tomb/"
-localtomb="/media/local.tomb/
+localtomb="/media/local.tomb/"
 lockfile="/local/mountpoint/tomb.lock"
 
 (flock 5
