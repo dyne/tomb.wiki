@@ -25,7 +25,7 @@ What we do is (periodically):
 
 ###The HORRIBLE code
 
-```bash
+```sh
 #/bin/bash
 # LOGIN SCRIPT
 
