@@ -31,22 +31,22 @@ What we do is (periodically):
 
 lockfile="/local/mountpoint/tomb.lock"
 
-export   imgpath=`zenity --file-selection --text='Seleziona il file da cui   estrarre la chiave' --title='Seleziona un file immagine'`
+export   imgpath=`zenity --file-selection --text='Choose an image file whith an embedded key' --title='Select File'`
 
 tomb exhume $imgpath /tmp/local.tomb
 
 (flock 5
 if ! tomb open /path/to/local.tomb -k /tmp/local.tomb.key; then
-    zenity --error --text='Non sono riuscito a montare la tomba locale!' --title='Orrore!'
+    zenity --error --text='Imposible to mount local tomb!' --title='Horror!'
     return 1
 fi
-zenity --notification --text='Tomba locale montata correttamente'
+zenity --notification --text='Local tomb correctly mounted'
 
 if sshfs remote.server:/ /local/mountpoint/; then
     tomb open /local/mountpoint/remote.tomb -k /tmp/local.tomb.key
-    zenity --notification --text=zenity --notification --text='Tomba remota montata correttamente'
+    zenity --notification --text=zenity --notification --text='Remote tomb correctly mounted'
 else
-    zenity --error --text='Non ho potuto montare la tomba remota!' --title='Orrore!'
+    zenity --error --text='Impossible to mount remote tomb!' --title='Horror!'
     return 1
 fi
 ) 5> $lockfile
@@ -62,9 +62,9 @@ remotetomb="/media/remote.tomb/"
 localtomb="/media/local.tomb/"
 
 if unison $remotetomb $localtomb;then
-	zenity --notification --text='Dati sincronizzati con successo' --title='Ok!'
+	zenity --notification --text='Data sync success' --title='Ok!'
 else
-	zenity --error --text='Non sono riuscito a sincronizzare i dati!' --title='Orrore!'
+	zenity --error --text='Data sync failed!' --title='Horror!'
 	return 1
 fi
 ```
