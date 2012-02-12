@@ -25,7 +25,7 @@ What we do is (periodically):
 
 ###The HORRIBLE code
 
-```bash
+```sh
 #!/bin/bash
 # LOGIN SCRIPT
 
@@ -52,11 +52,11 @@ else
     return 1
 fi
 ) 5> $lockfile
+```
 
 
 
-
-
+```sh
 # POST-HOOK IN REMOTE TOMB
 
 remotetomb="/media/remote.tomb/"
@@ -68,11 +68,11 @@ else
 	zenity --error --text='Non sono riuscito a sincronizzare i dati!' --title='Orrore!'
 	return 1
 fi
+```
 
 
 
-
-
+```sh
 #LOGOUT SCRIPT 
 
 lockfile="/local/mountpoint/tomb.lock"
@@ -87,11 +87,11 @@ else
 	return 1
 fi
 ) 5> $lockfile
+```
 
 
 
-
-
+```sh
 # CRON SCRIPT
 
 remotetomb="/media/remote.tomb/"
