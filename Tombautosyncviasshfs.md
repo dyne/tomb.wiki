@@ -100,7 +100,7 @@ localtomb="/media/local.tomb/"
 lockfile="/local/mountpoint/tomb.lock"
 
 (flock 5
-if !ping -c 1 lab.olocolors.org;then
+if !ping -c 1 remote.server;then
 	return 1
 elif  !mountpoint /local/mountpoint/; then
 	if sshfs remote.server:/ /local/mountpoint/; then
