@@ -81,9 +81,9 @@ wipe -f -s /tmp/local.tomb.key
 
 (flock 5
 if tomb close all; then
-	zenity --notification --text=zenity --notification --text='Tombe smontate correttamente'
+	zenity --notification --text=zenity --notification --text='Tombs closed your bones will rest in peace.'
 else
-	zenity --error --text='Non sono riuscito a smontare le tombe!' --title='Orrore!'
+	zenity --error --text='Problems closing tombs!' --title='Horror!'
 	return 1
 fi
 ) 5> $lockfile
