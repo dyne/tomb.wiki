@@ -44,7 +44,7 @@ zenity --notification --text='Local tomb correctly mounted'
 
 if sshfs remote.server:/ /local/mountpoint/; then
     tomb open /local/mountpoint/remote.tomb -k /tmp/local.tomb.key
-    zenity --notification --text=zenity --notification --text='Remote tomb correctly mounted'
+    zenity --notification --text='Remote tomb correctly mounted'
 else
     zenity --error --text='Impossible to mount remote tomb!' --title='Horror!'
     return 1
@@ -62,7 +62,7 @@ remotetomb="/media/remote.tomb/"
 localtomb="/media/local.tomb/"
 
 if unison $remotetomb $localtomb;then
-	zenity --notification --text='Data sync success' --title='Ok!'
+	zenity --notification --text='Data sync success'
 else
 	zenity --error --text='Data sync failed!' --title='Horror!'
 	return 1
@@ -81,7 +81,7 @@ wipe -f -s /tmp/local.tomb.key
 
 (flock 5
 if tomb close all; then
-	zenity --notification --text=zenity --notification --text='Tombs closed your bones will rest in peace.'
+	zenity --notification --text='Tombs closed your bones will rest in peace.'
 else
 	zenity --error --text='Problems closing tombs!' --title='Horror!'
 	return 1
