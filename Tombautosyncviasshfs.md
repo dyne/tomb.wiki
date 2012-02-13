@@ -33,7 +33,7 @@ lockfile="/local/mountpoint/tomb.lock"
 
 export   imgpath=`zenity --file-selection --text='Choose an image file whith an embedded key' --title='Select File'`
 
-tomb exhume $imgpath /tmp/local.tomb
+tomb exhume /tmp/local.tomb $imgpath
 
 (flock 5
 if ! tomb open /path/to/local.tomb -k /tmp/local.tomb.key; then
