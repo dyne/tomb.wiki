@@ -39,8 +39,9 @@ tomb exhume /tmp/local.tomb $imgpath
 if ! tomb open /path/to/local.tomb -k /tmp/local.tomb.key; then
     zenity --error --text='Imposible to mount local tomb!' --title='Horror!'
     return 1
+else
+    zenity --notification --text='Local tomb correctly mounted'
 fi
-zenity --notification --text='Local tomb correctly mounted'
 
 if sshfs remote.server:/ /local/mountpoint/; then
     tomb open /local/mountpoint/remote.tomb -k /tmp/local.tomb.key
