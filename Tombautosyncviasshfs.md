@@ -31,7 +31,7 @@ What we do is (periodically):
 
 lockfile="/local/mountpoint/tomb.lock"
 
-export   imgpath=`zenity --file-selection --text='Choose an image file whith an embedded key' --title='Select File'`
+imgpath=`zenity --file-selection --text='Choose an image file whith an embedded key' --title='Select File'`
 
 tomb exhume /tmp/local.tomb $imgpath
 
