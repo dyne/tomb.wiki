@@ -30,11 +30,13 @@ now you can compile with the classical three step process
 # ./configure; make; make install
 </code>
 
-Enjoy!
+An alternative and rather complete walkthrough to Install Tomb on Ubuntu 11.10 using sources and commandline commands (a solid and more deniable setup) is available on http://blog.anon.is/595
 
 == Install from packages ==
 
 === Debian or Ubuntu ===
+
+
 
 First, add the following lines to the bottom of your */etc/apt/sources.list* file to add the Dyne repository:
 
