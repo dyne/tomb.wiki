@@ -30,7 +30,7 @@ now you can compile with the classical three step process
 # ./configure; make; make install
 </code>
 
-An alternative and rather complete walkthrough to Install Tomb on Ubuntu 11.10 using sources and commandline commands (a solid and more deniable setup) is available on http://blog.anon.is/595
+An alternative and rather complete walkthrough to Install Tomb on Ubuntu using sources and commandline commands (a solid and more deniable setup) is available on http://blog.anon.is/595
 
 == Install from packages ==
 
