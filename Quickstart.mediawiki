@@ -20,7 +20,7 @@ tomb lock -k <tomb key name> <tomb name>
 == Open an existing tomb ==
 
 
-To open an exiating tomb use this command:
+To open an existing tomb use this command:
 
 <code>
 tomb open -k <tomb key name> </path-to-tomb/tomb-name>
