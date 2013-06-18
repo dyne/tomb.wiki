@@ -5,7 +5,13 @@ To create a new tomb just launch this 3 commands:
 
 <code>
 tomb dig -s <tomb size in Mb>  <tomb name>
+</code>
+
+<code>
 tomb forge -k <tomb key name>
+</code>
+
+<code>
 tomb lock -k <tomb key name> <tomb name>
 </code>
 
