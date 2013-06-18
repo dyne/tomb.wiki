@@ -1,10 +1,12 @@
 == Create a tomb ==
 
 
-To create a new tomb just launch this command:
+To create a new tomb just launch this 3 commands:
 
 <code>
-tomb create -s <tomb size in Mb>  <tomb name>
+tomb dig -s <tomb size in Mb>  <tomb name>
+tomb forge -k <tomb key name>
+tomb lock -k <tomb key name> <tomb name>
 </code>
 
 
@@ -14,15 +16,20 @@ tomb create -s <tomb size in Mb>  <tomb name>
 To open an exiating tomb use this command:
 
 <code>
-tomb open /path-to-tomb/tomb-name
+tomb open -k <tomb key name> </path-to-tomb/tomb-name>
 </code>
 
-if the key is in a different place of the tomb:
+if the key is from stdin:
 
 <code>
-tomb -k /path-to-key/key-name open /path-to-tomb/tomb-name
+cat <tomb key> | tomb open -k - /path-to-tomb/tomb-name
 </code>
 
+for instance if the "tomb.key" is on another server, use ssh without saving it to open "secret.tomb":
+
+<code>
+ssh my.other.server.net 'cat tomb.key' | tomb open -k - secrets.tomb
+</code>
 
 == Close one or more tombs ==
 
