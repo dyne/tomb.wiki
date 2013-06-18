@@ -1,5 +1,6 @@
 == Create a tomb ==
 
+("tomb create" command is now deprecated!)
 
 To create a new tomb just launch this 3 commands:
 
