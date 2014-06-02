@@ -34,11 +34,13 @@ If the key is from stdin:
 cat <tomb key> | tomb open -k - /path-to-tomb/tomb-name
 </code>
 
-for instance if the "tomb.key" is on another server, use ssh without saving it to open "secret.tomb":
+For instance if the "tomb.key" is on another server, use ssh without saving it to open "secret.tomb":
 
 <code>
 ssh my.other.server.net 'cat tomb.key' | tomb open -k - secrets.tomb
 </code>
+
+Will make your secrets.tomb contents accessible in /media/secrets.tomb/
 
 == Close one or more tombs ==
 
