@@ -6,6 +6,10 @@ So, you want to help us testing `tomb`: great.
 
 How can you do it? It depends on 1) what you want to test 2) what _distro_ you use / how skilled are you
 
+In tomb sources extras/test the directory contains test units for Tomb.
+
+Run `make` to go through all test units, this will try various operations with tomb and return a list of success or failures.
+
 =============
 Bleeding edge
 =============
@@ -28,23 +32,3 @@ _gitbranch="master"
 changing ``_gituser`` and ``_gitbranch`` according to your needs.
 
 Now, you can test tomb!
-
-----------
-Others
-----------
-
-I don't exactly know :(
-Probably the best thing is to uninstall tomb from your system (eg. ``sudo apt-get remove tomb`` )
-Then install it manually doing:
-```sh
-git clone 'git://github.com/UserName/Tomb.git'    #of course, change UserName with the name of the dev you are pulling from
-cd Tomb
-git checkout BranchName   #change BranchName with the name of the branch you are pulling from (default is "master")
-autoreconf -i
-./configure
-make
-make install
-```
-
-Now you have the bleeding edge version of Tomb installed on your system!
-The downside is that it's not easy to uninstall it :(
