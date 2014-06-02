@@ -4,7 +4,7 @@
 To hide the key inside an image file (jpeg):
 
 <code>
-tomb  bury /path/to/key /path/to/file.jpg
+tomb  bury -k /path/to/key /path/to/file.jpg
 </code>
 
 
@@ -14,7 +14,7 @@ tomb  bury /path/to/key /path/to/file.jpg
 To extract a pre-hidden key:
 
 <code>
-tomb exhume /path/to/key /path/to/file.jpg
+tomb exhume -k /path/to/key /path/to/file.jpg
 </code>
 
 
