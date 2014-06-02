@@ -26,7 +26,7 @@ To open an existing tomb use this command:
 tomb open -k <tomb key name> </path-to-tomb/tomb-name>
 </code>
 
-The last argument is a path indicating where to mount the open tomb. It is optional and if not specified the tomb will be mounted on /media/tomb-name.
+The open tomb will be mounted in /media/tomb-name.
 
 If the key is from stdin:
 
