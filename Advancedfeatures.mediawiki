@@ -26,10 +26,10 @@ Hooks are special files that can be placed inside the tomb and trigger actions w
 
 This hook file is useful to mount specified directory from the tomb in the user's home.
 
-Suppose that you want to store securely in a tomb some directory placed in your home but theese directories must to be exactly where they are and not inside the tomb. For example the directories Mail and Documents.
+Suppose that you want to store securely in a tomb some directory placed in your home but these directories must to be exactly where they are and not inside the tomb. For example the directories Mail and Documents.
 
 Bind-hooks helps you to solve this problem.
-Just move theese directories in the tomb's root and create a file named bind-hooks in the same place.
+Just move these directories in the tomb's root and create a file named bind-hooks in the same place.
 Now put inside the file a two columns table like the one in the example:
 
 <code>
