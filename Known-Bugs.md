@@ -24,7 +24,7 @@ a good practice to change it using the `setkey` command on a secure
 machine, possibly while off-line or in single user mode.
 
 ## Ending newline in tomb keys
-###### 2.2
+###### Tomb 2.2
 
 When used to forge new keys, Tomb version 2.2 incorrectly added a new
 line ('\n', 0x0A) character at the end of each key's secret sequence
@@ -36,7 +36,7 @@ should always ignore the final newline when present in the secret
 material obtained after decoding the key with the password.
 
 ## Versioning and stdin key
-###### 1.5
+###### Tomb 1.5
 
 Due to distraction tomb version 1.5 displays its version as 1.4.
 Also version 1.5 did not work when using -k - to pipe keys from
@@ -45,7 +45,7 @@ This was a minor vulnerability fixed in 1.5.1.
 
 
 ## Key compatibility broken
-###### 1.3 and 1.3.1
+###### Tomb 1.3 and Tomb 1.3.1
 
 Due to an error in the creation and decoding of key files, release
 versions 1.3 and 1.3.1 cannot open older tombs, plus the tombs created
@@ -68,7 +68,7 @@ particular attention to this issue, however that release series was
 out as latest for less than a month.
 
 ## Password Spaces Bug
-###### 1.2
+###### Tomb 1.2
 
 First of all, an important notice: the previous version of Tomb had a bug.
 **A VERY GRAVE BUG**. Passwords containing odd characters where badly
