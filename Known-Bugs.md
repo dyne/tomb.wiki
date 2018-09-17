@@ -3,20 +3,20 @@
 
 An important part of Tomb's security model is to *make it hard for
 attackers to enter in possession of both key and data storage*: once
-that happens, bruteforcing the password can be relatively easy.
+that happens, brute-forcing the password can be relatively easy.
 
-Protection from bruteforcing is provided by the KDF module that can
+Protection from brute-forcing is provided by the KDF module that can
 be optionally compiled in `extras/kdf-keys` and installed.
 
 If a key is buried in an image and then the image is stolen, the KDF
-protection does not works because *attackers can bruteforce easily
+protection does not works because *attackers can brute-force easily
 using steghide dictionary attacks*: once found the password is the
 same for the steg crypto and the key crypto.
 
 Users should keep in mind these issues when planning their encryption
 scheme and, when relying on steganography, keep the image always
 mixed in the same folder with many more images since that will be the
-multiplier making it slightly harder to bruteforce their password.
+multiplier making it slightly harder to brute-force their password.
 
 In most cases consider that *password bruteforce is a feasible attack
 vector on keys*. If there are doubts about a key being compromised is
@@ -74,7 +74,7 @@ First of all, an important notice: the previous version of Tomb had a bug.
 **A VERY GRAVE BUG**. Passwords containing odd characters where badly
 interpreted: this means that if you password was `I am 12!! perfectly
 7^!@^#38123 secure`, it could have been understood by tomb as `I`. yes, it
-was "splitted" at the first odd character. And yes, you thought to have a
+was "split" at the first odd character. And yes, you thought to have a
 really great passphrase. Instead, you were using a single character one.
 Try it yourself, even with an old release of tomb. You might be able to
 open your tomb using just `I` as password.
@@ -84,7 +84,7 @@ created and used. You need to create a new one, move the content, then
 securely delete the old tomb and the old key.
 
 **Is it my case?** There are several ways to check:
-1. **Askpass**: use `tomb askpass`. Enter your password, and check if it printed what you tiped, or a shorter one.
+1. **Askpass**: use `tomb askpass`. Enter your password, and check if it printed what you typed, or a shorter one.
 
 2. **Try a shorter password:** Suppose your password is `a very good password`.
 Try using just `a` as password. If it correctly opens your password, you are affected by the bug.
@@ -94,8 +94,8 @@ Try using just `a` as password. If it correctly opens your password, you are aff
 1. **The hard way:** Well, actually not that hard.
     * Create a new tomb, and use a password with no spaces.
     * Move the content from the old to the new one.
-    * WIPE the old tomb and, most importantly, the old key (actually, wiping the key shoudl be enough).
-    Please note that you shouldn't just _delete_ the file; you have to securely delete it. There are lots of tools that can do it, altough their effectiveness is debated, especially on journaling filesystems, like ext3/ext4. You can check `wipe`, `srm`. `shred`
+    * WIPE the old tomb and, most importantly, the old key (actually, wiping the key should be enough).
+    Please note that you shouldn't just _delete_ the file; you have to securely delete it. There are lots of tools that can do it, although their effectiveness is debated, especially on journaling filesystems, like ext3/ext4. You can check `wipe`, `srm`. `shred`
     Note that, if you have copies of your old key, you should wipe them as well
 
 2. **Passwd:** We are working on the introduction of a tomb subcommand to
