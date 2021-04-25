@@ -8,7 +8,7 @@ tomb  bury -k /path/to/key /path/to/file.jpg
 </code>
 
 
-== Extracts an hidden key ==
+== Extracts a hidden key ==
 
 
 To extract a pre-hidden key:
