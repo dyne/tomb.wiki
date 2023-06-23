@@ -2,17 +2,17 @@
 
 **THE CODE IN THIS PAGE IS HORRIBLE AND DISGUSTING!!!**
 
-**READ TI JUST IF YOU UNDERSTAND IT AND YOU WANT TO DEBUG**
+**JUST USE IT IF YOU UNDERSTAND IT AFTER READING AND YOU WANT TO DEBUG**
 
 **######################################################**
 
-###Scenario
+## Scenario
 
 We have two laptop: a big one and a netbook and we need to share a tomb with personal settings and data.
 
-###Description
+## Description
 
-unfortunately, we can't just use a "shared" tomb, because tomb cannot be mounted by more than one computer.
+Unfortunately, we can't just use a "shared" tomb, because tomb cannot be mounted by more than one computer.
 Furthermore, tomb has (still) no way to use a lock. So, we need to do it ourselves with an external lock (just aside to the tomb).
 
 What we do is (periodically):
@@ -23,7 +23,9 @@ What we do is (periodically):
  4. unmounting
  5. releasing the lock
 
-###The HORRIBLE code
+## The HORRIBLE code
+
+### Login Script
 
 ```sh
 #!/bin/bash
@@ -53,7 +55,7 @@ fi
 ) 5> $lockfile
 ```
 
-
+### Post-Hook in remote Tomb
 
 ```sh
 #!/bin/bash
@@ -70,7 +72,7 @@ else
 fi
 ```
 
-
+### Logout Script
 
 ```sh
 #!/bin/bash
@@ -90,7 +92,7 @@ fi
 ) 5> $lockfile
 ```
 
-
+### Cron script
 
 ```sh
 #!/bin/bash
