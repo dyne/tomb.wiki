@@ -38,9 +38,9 @@ unsecure cloud service.
 
 Open a terminal and launch this command to create a tomb of X MB:
 
-<code>
+```sh
 tomb create -s X <tomb-name>
-</code>
+```
 
 It is recommended to not create the tomb inside one of the Dropbox directories
 because Tomb create contextually the encryption key that must be in a separated 
@@ -48,29 +48,29 @@ place to keep security.
 
 Put your tomb encryption key in a secure place :
 
-<code>
+```sh
 mv <tomb-name>.tomb.key /secure/place/
-</code>
+```
 
 and move the tomb file inside a Dropbox shared directory:
 
-<code>
+```sh
 mv <tomb-name>.tomb /dropbox/shared/directory/
-</code>
+```
 
 Now everything must be ready to securely store your data inside the cloud
 whitout sacrifice your privacy.
 
 When you need access the tomb just launch this command:
 
-<code>
+```sh
 tomb -k /secure/place/<tomb-name>.tomb.key open /dropbox/shared/directory/<tomb-name>.tomb
-</code>
+```
 
 your tomb will be open and accessible inside the media directory like so:
 
-<code>
+```sh
 /media/<tomb-name>.tomb/
-</code>
+```
 
 Enjoy secure cloud!
